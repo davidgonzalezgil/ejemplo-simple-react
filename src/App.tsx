@@ -17,7 +17,7 @@ import Eje09 from './pages/Eje09'
 import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
-import { Eje13 } from './pages/Eje13'
+import Eje13 from './pages/Eje13'
 import { Eje14 } from './pages/Eje14'
 import { Eje15 } from './pages/Eje15'
 import { Eje16 } from './pages/Eje16'
@@ -29,10 +29,20 @@ function App() {
   return (
     <>
       <nav className="flex flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap border-b-2 border-white px-4 py-4 text-sm">
-        <Link to="/psoe">PSOE</Link>
-        <Link to="/vox">VOX</Link>
-        <Link to="/pp">PP</Link>
-        <Link to="/frenteamplio">FrenteAmplio</Link>
+        {/* Partidos políticos con colores */}
+        <Link to="/psoe" className="font-bold text-red-600 hover:underline">
+          PSOE
+        </Link>
+        <Link to="/vox" className="font-bold text-green-600 hover:underline">
+          VOX
+        </Link>
+        <Link to="/pp" className="font-bold text-blue-600 hover:underline">
+          PP
+        </Link>
+        <Link to="/frenteamplio" className="font-bold text-purple-600 hover:underline">
+          FrenteAmplio
+        </Link>
+
         <Link to="/contactos">Contactos</Link>
         <Link to="/productos">Productos</Link>
         <Link to="/eje01">Eje01</Link>
@@ -44,17 +54,24 @@ function App() {
         <Link to="/eje07">Eje07</Link>
         <Link to="/eje08">Eje08</Link>
         <Link to="/eje09">Eje09</Link>
-        <Link to="/eje09_ejercicio">Eje09_ejercicio</Link>
+
+        {/* Ejercicio destacado para el profesor */}
+        <Link
+          to="/eje09_ejercicio"
+          className="rounded bg-amber-400 px-2 py-0.5 font-bold text-black hover:bg-amber-300"
+        >
+          Eje09_ejercicio
+        </Link>
+
         <Link to="/eje10">Eje10</Link>
         <Link to="/eje11">Eje11</Link>
         <Link to="/eje12">Eje12</Link>
         <Link to="/eje13">Eje13</Link>
         <Link to="/eje14">Eje14</Link>
-        <Link to="/eje15">Eje15</Link>
+        <Link to="/eje15/33">Eje15</Link>
         <Link to="/eje16">Eje16</Link>
         <Link to="/eje17">Eje17</Link>
         <Link to="/eje18">Eje18</Link>
-
       </nav>
 
       <main className="text-center">
@@ -82,10 +99,11 @@ function App() {
           <Route path="/eje12" element={<Eje12 />} />
           <Route path="/eje13" element={<Eje13 />} />
           <Route path="/eje14" element={<Eje14 />} />
-          <Route path="/eje15" element={<Eje15 />} />
+          <Route path="/eje15/:id" element={<Eje15 />} />
           <Route path="/eje16" element={<Eje16 />} />
           <Route path="/eje17" element={<Eje17 />} />
           <Route path="/eje18" element={<Eje18 />} />
+          <Route path="*" element={<h1>404 - Página no encontrada</h1>} />
         </Routes>
       </main>
     </>
