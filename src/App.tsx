@@ -24,6 +24,7 @@ import { Eje16 } from './pages/Eje16'
 import { Eje17 } from './pages/Eje17'
 import { Eje18 } from './pages/Eje18'
 import Eje09_ejercicio from './pages/Eje09_ejercicio'
+import { Eje15Butacas } from './pages/Eje15Butacas'
 
 function App() {
   return (
@@ -69,6 +70,12 @@ function App() {
         <Link to="/eje13">Eje13</Link>
         <Link to="/eje14">Eje14</Link>
         <Link to="/eje15/33">Eje15</Link>
+        <Link
+          to="/eje15butaca/33"
+          className="rounded bg-amber-400 px-2 py-0.5 font-bold text-black hover:bg-amber-300"
+        >
+          Eje15Butacas
+        </Link>
         <Link to="/eje16">Eje16</Link>
         <Link to="/eje17">Eje17</Link>
         <Link to="/eje18">Eje18</Link>
@@ -100,6 +107,7 @@ function App() {
           <Route path="/eje13" element={<Eje13 />} />
           <Route path="/eje14" element={<Eje14 />} />
           <Route path="/eje15/:id" element={<Eje15 />} />
+          <Route path="/eje15butaca/:id" element={<Eje15Butacas />} />
           <Route path="/eje16" element={<Eje16 />} />
           <Route path="/eje17" element={<Eje17 />} />
           <Route path="/eje18" element={<Eje18 />} />
