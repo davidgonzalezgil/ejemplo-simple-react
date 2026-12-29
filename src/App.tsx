@@ -13,6 +13,7 @@ import Eje05 from './pages/Eje05'
 import Eje06 from './pages/Eje06'
 import Eje07 from './pages/Eje07'
 import Eje08 from './pages/Eje08'
+import Eje08Repaso from './pages/Eje08Repaso'
 import Eje09 from './pages/Eje09'
 import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
@@ -54,6 +55,7 @@ function App() {
         <Link to="/eje06">Eje06</Link>
         <Link to="/eje07">Eje07</Link>
         <Link to="/eje08">Eje08</Link>
+        <Link to="/eje08Repaso">Eje08Repaso</Link>
         <Link to="/eje09">Eje09</Link>
 
         {/* Ejercicio destacado para el profesor */}
@@ -99,6 +101,7 @@ function App() {
           <Route path="/eje06" element={<Eje06 />} />
           <Route path="/eje07" element={<Eje07 />} />
           <Route path="/eje08" element={<Eje08 />} />
+          <Route path='/eje08Repaso' element={<Eje08Repaso />} />
           <Route path="/eje09" element={<Eje09 />} />
           <Route path="/eje09_ejercicio" element={<Eje09_ejercicio />} />
           <Route path="/eje10" element={<Eje10 />} />
