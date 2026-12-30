@@ -1,3 +1,9 @@
+/**
+ * Sirve para convertir arrays de datos (strings u objetos) 
+ * en elementos HTML (<li>, tarjetas, filas, etc.) sin escribirlos uno a uno,
+ *  usando siempre una key única en cada elemento.
+ */
+
 const nombres = ['Daniel', 'Antonio', 'Pepe', 'Marta', 'Angel'];
 
 const asignaturas = [
@@ -37,5 +43,37 @@ function Profesores() {
 }
 
 export default function Eje10() {
-  return <Profesores />;
+  return <>
+  <div>
+    <Profesores />
+    <CatalogoJuegos></CatalogoJuegos>
+  </div>
+  </>
+}
+
+// OTRO
+const juegos = [
+  { id: 1, titulo: "Elden Ring", nota: 9.5 },
+  { id: 2, titulo: "Cyberpunk 2077", nota: 8.2 },
+  { id: 3, titulo: "Gollum", nota: 3.5 },
+  { id: 4, titulo: "Hollow Knight", nota: 9.8 },
+  { id: 5, titulo: "Redfall", nota: 4.1 },
+];
+
+function CatalogoJuegos() {
+  return (
+    <>
+      <h2>JUEGOS</h2>
+      <ul>
+        {juegos.map((juego) => (
+          <li
+            key={juego.id}
+            style={{ color: juego.nota < 5 ? "red" : "green" }}
+          >
+            {juego.titulo} - Nota: {juego.nota}
+          </li>
+        ))}
+      </ul>
+    </>
+  );
 }
